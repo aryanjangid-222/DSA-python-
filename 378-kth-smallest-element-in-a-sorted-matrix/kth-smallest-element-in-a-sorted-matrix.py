@@ -1,8 +1,6 @@
 class Solution(object):
     def kthSmallest(self, matrix, k):
         check = []
-        for el in matrix:
-            for i in el:
-                check.append(i)
-        check.sort()
-        return check[k-1]
+        for raw in matrix:
+            check += list(el for el in raw)
+        return sorted(check)[k-1]
