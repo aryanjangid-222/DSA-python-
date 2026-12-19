@@ -5,4 +5,6 @@ class Solution(object):
             pre += el
             if pre == s:
                 return True
+            elif len(pre) >= len(s):
+                return False
         return False
